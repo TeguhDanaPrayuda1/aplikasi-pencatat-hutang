@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Pencatat Hutang</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Aplikasi Pencatat Hutang</h1>
+    </header>
+    <main>
+        <section id="form-section">
+            <h2>Tambah Hutang</h2>
+            <form id="debt-form">
+                <label for="name">Nama:</label>
+                <input type="text" id="name" required>
+
+                <label for="amount">Jumlah (Rp):</label>
+                <input type="number" id="amount" required>
+
+                <label for="date">Tanggal:</label>
+                <input type="date" id="date" required>
+
+                <label for="due-date">Jatuh Tempo:</label>
+                <input type="date" id="due-date">
+
+                <label for="status">Status:</label>
+                <select id="status">
+                    <option value="unpaid">Belum Lunas</option>
+                    <option value="paid">Lunas</option>
+                </select>
+
+                <button type="submit">Tambah</button>
+            </form>
+        </section>
+
+        <section id="list-section">
+            <h2>Daftar Hutang</h2>
+            <table id="debt-table">
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Jumlah (Rp)</th>
+                        <th>Tanggal</th>
+                        <th>Jatuh Tempo</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
